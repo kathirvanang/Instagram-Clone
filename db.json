@@ -1,0 +1,586 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "username": "john_doe",
+        "name": "John Doe",
+        "profilePic": "https://i.pravatar.cc/150?img=1",
+        "verified": true
+      },
+      "location": "New York, USA",
+      "image": "https://picsum.photos/id/1015/600/700",
+      "caption": "Enjoying the beautiful mountains 🏔️",
+      "likes": 9879,
+      "comments": 125,
+      "shares": 42,
+      "saved": false,
+      "liked": false,
+      "time": "2h ago"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "emma_watson",
+        "name": "Emma",
+        "profilePic": "https://i.pravatar.cc/150?img=5",
+        "verified": true
+      },
+      "location": "London",
+      "image": "https://picsum.photos/id/1025/600/700",
+      "caption": "Weekend vibes ❤️",
+      "likes": 8572,
+      "comments": 532,
+      "shares": 61,
+      "saved": false,
+      "liked": true,
+      "time": "5h ago"
+    },
+    {
+      "id": "3",
+      "user": {
+        "username": "alex_23",
+        "name": "Alex",
+        "profilePic": "https://i.pravatar.cc/150?img=12",
+        "verified": false
+      },
+      "location": "Paris",
+      "image": "https://picsum.photos/id/1035/600/700",
+      "caption": "Coffee + Coding ☕💻",
+      "likes": 1024,
+      "comments": 98,
+      "shares": 15,
+      "saved": true,
+      "liked": false,
+      "time": "8h ago"
+    },
+    {
+      "id": "4",
+      "user": {
+        "username": "travelgirl",
+        "name": "Sophia",
+        "profilePic": "https://i.pravatar.cc/150?img=20",
+        "verified": true
+      },
+      "location": "Maldives",
+      "image": "https://picsum.photos/id/1043/600/700",
+      "caption": "Paradise found 🌊",
+      "likes": 18943,
+      "comments": 1102,
+      "shares": 220,
+      "saved": false,
+      "liked": true,
+      "time": "10h ago"
+    },
+    {
+      "id": "5",
+      "user": {
+        "username": "techworld",
+        "name": "Tech World",
+        "profilePic": "https://i.pravatar.cc/150?img=35",
+        "verified": true
+      },
+      "location": "San Francisco",
+      "image": "https://picsum.photos/id/180/600/700",
+      "caption": "React 19 is awesome 🚀",
+      "likes": 6754,
+      "comments": 342,
+      "shares": 83,
+      "saved": false,
+      "liked": false,
+      "time": "12h ago"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "emma_watson",
+        "name": "Emma",
+        "profilePic": "https://i.pravatar.cc/150?img=5",
+        "verified": true
+      },
+      "location": "London",
+      "image": "https://picsum.photos/id/1025/600/700",
+      "caption": "Weekend vibes ❤️",
+      "likes": 8572,
+      "comments": 532,
+      "shares": 61,
+      "saved": false,
+      "liked": true,
+      "time": "5h ago"
+    },
+    {
+      "id": "3",
+      "user": {
+        "username": "alex_23",
+        "name": "Alex",
+        "profilePic": "https://i.pravatar.cc/150?img=12",
+        "verified": false
+      },
+      "location": "Paris",
+      "image": "https://picsum.photos/id/1035/600/700",
+      "caption": "Coffee + Coding ☕💻",
+      "likes": 1024,
+      "comments": 98,
+      "shares": 15,
+      "saved": true,
+      "liked": false,
+      "time": "8h ago"
+    },
+    {
+      "id": "4",
+      "user": {
+        "username": "travelgirl",
+        "name": "Sophia",
+        "profilePic": "https://i.pravatar.cc/150?img=20",
+        "verified": true
+      },
+      "location": "Maldives",
+      "image": "https://picsum.photos/id/1043/600/700",
+      "caption": "Paradise found 🌊",
+      "likes": 18943,
+      "comments": 1102,
+      "shares": 220,
+      "saved": false,
+      "liked": true,
+      "time": "10h ago"
+    },
+    {
+      "id": "5",
+      "user": {
+        "username": "techworld",
+        "name": "Tech World",
+        "profilePic": "https://i.pravatar.cc/150?img=35",
+        "verified": true
+      },
+      "location": "San Francisco",
+      "image": "https://picsum.photos/id/180/600/700",
+      "caption": "React 19 is awesome 🚀",
+      "likes": 6754,
+      "comments": 342,
+      "shares": 83,
+      "saved": false,
+      "liked": false,
+      "time": "12h ago"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "emma_watson",
+        "name": "Emma",
+        "profilePic": "https://i.pravatar.cc/150?img=5",
+        "verified": true
+      },
+      "location": "London",
+      "image": "https://picsum.photos/id/1025/600/700",
+      "caption": "Weekend vibes ❤️",
+      "likes": 8572,
+      "comments": 532,
+      "shares": 61,
+      "saved": false,
+      "liked": true,
+      "time": "5h ago"
+    },
+    {
+      "id": "3",
+      "user": {
+        "username": "alex_23",
+        "name": "Alex",
+        "profilePic": "https://i.pravatar.cc/150?img=12",
+        "verified": false
+      },
+      "location": "Paris",
+      "image": "https://picsum.photos/id/1035/600/700",
+      "caption": "Coffee + Coding ☕💻",
+      "likes": 1024,
+      "comments": 98,
+      "shares": 15,
+      "saved": true,
+      "liked": false,
+      "time": "8h ago"
+    },
+    {
+      "id": "4",
+      "user": {
+        "username": "travelgirl",
+        "name": "Sophia",
+        "profilePic": "https://i.pravatar.cc/150?img=20",
+        "verified": true
+      },
+      "location": "Maldives",
+      "image": "https://picsum.photos/id/1043/600/700",
+      "caption": "Paradise found 🌊",
+      "likes": 18943,
+      "comments": 1102,
+      "shares": 220,
+      "saved": false,
+      "liked": true,
+      "time": "10h ago"
+    },
+    {
+      "id": "5",
+      "user": {
+        "username": "techworld",
+        "name": "Tech World",
+        "profilePic": "https://i.pravatar.cc/150?img=35",
+        "verified": true
+      },
+      "location": "San Francisco",
+      "image": "https://picsum.photos/id/180/600/700",
+      "caption": "React 19 is awesome 🚀",
+      "likes": 6754,
+      "comments": 342,
+      "shares": 83,
+      "saved": false,
+      "liked": false,
+      "time": "12h ago"
+    },
+    {
+      "id": "2",
+      "user": {
+        "username": "emma_watson",
+        "name": "Emma",
+        "profilePic": "https://i.pravatar.cc/150?img=5",
+        "verified": true
+      },
+      "location": "London",
+      "image": "https://picsum.photos/id/1025/600/700",
+      "caption": "Weekend vibes ❤️",
+      "likes": 8572,
+      "comments": 532,
+      "shares": 61,
+      "saved": false,
+      "liked": true,
+      "time": "5h ago"
+    },
+    {
+      "id": "3",
+      "user": {
+        "username": "alex_23",
+        "name": "Alex",
+        "profilePic": "https://i.pravatar.cc/150?img=12",
+        "verified": false
+      },
+      "location": "Paris",
+      "image": "https://picsum.photos/id/1035/600/700",
+      "caption": "Coffee + Coding ☕💻",
+      "likes": 1024,
+      "comments": 98,
+      "shares": 15,
+      "saved": true,
+      "liked": false,
+      "time": "8h ago"
+    },
+    {
+      "id": "4",
+      "user": {
+        "username": "travelgirl",
+        "name": "Sophia",
+        "profilePic": "https://i.pravatar.cc/150?img=20",
+        "verified": true
+      },
+      "location": "Maldives",
+      "image": "https://picsum.photos/id/1043/600/700",
+      "caption": "Paradise found 🌊",
+      "likes": 18943,
+      "comments": 1102,
+      "shares": 220,
+      "saved": false,
+      "liked": true,
+      "time": "10h ago"
+    },
+    {
+      "id": "5",
+      "user": {
+        "username": "techworld",
+        "name": "Tech World",
+        "profilePic": "https://i.pravatar.cc/150?img=35",
+        "verified": true
+      },
+      "location": "San Francisco",
+      "image": "https://picsum.photos/id/180/600/700",
+      "caption": "React 19 is awesome 🚀",
+      "likes": 6754,
+      "comments": 342,
+      "shares": 83,
+      "saved": false,
+      "liked": false,
+      "time": "12h ago"
+    }
+  ],
+  "stories": [
+    {
+      "id": "1",
+      "username": "john_doe",
+      "profilePic": "https://i.pravatar.cc/150?img=10",
+      "seen": false,
+      "image": "https://picsum.photos/id/1015/400/700"
+    },
+    {
+      "id": "2",
+      "username": "emma_watson",
+      "profilePic": "https://i.pravatar.cc/150?img=8",
+      "seen": false,
+      "image": "https://picsum.photos/id/900/400/700"
+    },
+    {
+      "id": "3",
+      "username": "alex_23",
+      "profilePic": "https://i.pravatar.cc/150?img=12",
+      "image": "https://picsum.photos/id/1025/400/700",
+      "seen": true
+    },
+    {
+      "id": "4",
+      "username": "travelgirl",
+      "profilePic": "https://i.pravatar.cc/150?img=20",
+      "image": "https://picsum.photos/id/1000/400/700",
+      "seen": false
+    },
+    {
+      "id": "5",
+      "username": "techworld",
+      "profilePic": "https://i.pravatar.cc/150?img=35",
+      "image": "https://picsum.photos/id/400/400/700",
+      "seen": true
+    },
+    {
+      "id": "6",
+      "username": "alex_23",
+      "profilePic": "https://i.pravatar.cc/150?img=12",
+      "image": "https://picsum.photos/id/200/400/700",
+      "seen": true
+    },
+    {
+      "id": "7",
+      "username": "travelgirl",
+      "profilePic": "https://i.pravatar.cc/150?img=20",
+      "image": "https://picsum.photos/id/1050/400/700",
+      "seen": false
+    },
+    {
+      "id": "8",
+      "username": "techworld",
+      "profilePic": "https://i.pravatar.cc/150?img=65",
+      "image": "https://picsum.photos/id/950/400/700",
+      "seen": true
+    },
+    {
+      "id": "9",
+      "username": "alex_23",
+      "profilePic": "https://i.pravatar.cc/150?img=32",
+      "image": "https://picsum.photos/id/200/400/700",
+      "seen": true
+    },
+    {
+      "id": "10",
+      "username": "travelgirl",
+      "profilePic": "https://i.pravatar.cc/150?img=50",
+      "image": "https://picsum.photos/id/1050/400/700",
+      "seen": false
+    },
+    {
+      "id": "11",
+      "username": "techworld",
+      "profilePic": "https://i.pravatar.cc/150?img=45",
+      "image": "https://picsum.photos/id/950/400/700",
+      "seen": true
+    }
+  ],
+  "suggestions": [
+    {
+      "id": "1",
+      "username": "Messi",
+      "profilePic": "https://i.pravatar.cc/150?img=20",
+      "mutual": "12 mutual friends"
+    },
+    {
+      "id": "2",
+      "username": "jessica",
+      "profilePic": "https://i.pravatar.cc/150?img=45",
+      "mutual": "5 mutual friends"
+    },
+    {
+      "id": "3",
+      "username": "Vijay",
+      "profilePic": "https://i.pravatar.cc/150?img=50",
+      "mutual": "8 mutual friends"
+    },
+    {
+      "id": "4",
+      "username": "Surya",
+      "profilePic": "https://i.pravatar.cc/150?img=55",
+      "mutual": "9 mutual friends"
+    },
+    {
+      "id": "5",
+      "username": "Leo",
+      "profilePic": "https://i.pravatar.cc/150?img=60",
+      "mutual": "22 mutual friends"
+    },
+    {
+      "id": "6",
+      "username": "Karthi",
+      "profilePic": "https://i.pravatar.cc/150?img=65",
+      "mutual": "9 mutual friends"
+    },
+    {
+      "id": "7",
+      "username": "Danush",
+      "profilePic": "https://i.pravatar.cc/150?img=70",
+      "mutual": "22 mutual friends"
+    },
+    {
+      "id": "8",
+      "username": "Ajith",
+      "profilePic": "https://i.pravatar.cc/150?img=12",
+      "mutual": "8 mutual friends"
+    },
+    {
+      "id": "9",
+      "username": "John",
+      "profilePic": "https://i.pravatar.cc/150?img=24",
+      "mutual": "9 mutual friends"
+    },
+    {
+      "id": "10",
+      "username": "Jack",
+      "profilePic": "https://i.pravatar.cc/150?img=85",
+      "mutual": "22 mutual friends"
+    },
+    {
+      "id": "11",
+      "username": "Rithik",
+      "profilePic": "https://i.pravatar.cc/150?img=90",
+      "mutual": "9 mutual friends"
+    },
+    {
+      "id": "12",
+      "username": "Anitha",
+      "profilePic": "https://i.pravatar.cc/150?img=90",
+      "mutual": "22 mutual friends"
+    },
+    {
+      "id": "13",
+      "username": "Losliya",
+      "profilePic": "https://i.pravatar.cc/150?img=86",
+      "mutual": "9 mutual friends"
+    },
+    {
+      "id": "14",
+      "username": "Alok",
+      "profilePic": "https://i.pravatar.cc/150?img=90",
+      "mutual": "26 mutual friends"
+    },
+    {
+      "id": "15",
+      "username": "Virat",
+      "profilePic": "https://i.pravatar.cc/150?img=86",
+      "mutual": "19 mutual friends"
+    },
+    {
+      "id": "16",
+      "username": "Rohit",
+      "profilePic": "https://i.pravatar.cc/150?img=90",
+      "mutual": "32 mutual friends"
+    },
+    {
+      "id": "17",
+      "username": "Zoro",
+      "profilePic": "https://i.pravatar.cc/150?img=86",
+      "mutual": "33 mutual friends"
+    },
+    {
+      "id": "18",
+      "username": "SpiderMan",
+      "profilePic": "https://i.pravatar.cc/150?img=90",
+      "mutual": "8 mutual friends"
+    },
+    {
+      "id": "19",
+      "username": "Tony Stark",
+      "profilePic": "https://i.pravatar.cc/150?img=86",
+      "mutual": "14 mutual friends"
+    },
+    {
+      "id": "20",
+      "username": "Dani",
+      "profilePic": "https://i.pravatar.cc/150?img=90",
+      "mutual": "7 mutual friends"
+    }
+  ],
+  "followers": [
+    {
+      "id": "2",
+      "username": "emma_watson",
+      "name": "Emma Watson",
+      "profilePic": "https://i.pravatar.cc/150?img=5",
+      "following": true
+    },
+    {
+      "id": "3",
+      "username": "alex_23",
+      "name": "Alex",
+      "profilePic": "https://i.pravatar.cc/150?img=12",
+      "following": false
+    },
+    {
+      "id": "4",
+      "username": "priya_3",
+      "name": "Sophia",
+      "profilePic": "https://i.pravatar.cc/150?img=20",
+      "following": true
+    },
+    {
+      "id": "5",
+      "username": "tom_1",
+      "name": "Tech World",
+      "profilePic": "https://i.pravatar.cc/150?img=35",
+      "following": false
+    },
+    {
+      "id": "6",
+      "username": "deva_5",
+      "name": "Developer",
+      "profilePic": "https://i.pravatar.cc/150?img=50",
+      "following": true
+    },
+    {
+      "id": "7",
+      "username": "michael_67",
+      "name": "Michael",
+      "profilePic": "https://i.pravatar.cc/150?img=40",
+      "following": false
+    },
+    {
+      "id": "8",
+      "username": "jessica_8",
+      "name": "Jessica",
+      "profilePic": "https://i.pravatar.cc/150?img=45",
+      "following": true
+    },
+    {
+      "id": "E0YBT9dkrTo",
+      "username": "Leo",
+      "profilePic": "https://i.pravatar.cc/150?img=70",
+      "following": true
+    },
+    {
+      "id": "ibHMd4EwfzA",
+      "username": "Danush",
+      "profilePic": "https://i.pravatar.cc/150?img=70",
+      "following": true
+    },
+    {
+      "id": "TdR0nm5YUfw",
+      "username": "jessica",
+      "profilePic": "https://i.pravatar.cc/150?img=45",
+      "following": true
+    }
+  ],
+  "profile": {
+    "id": 1,
+    "username": "anu_25",
+    "profilePic": "https://i.pravatar.cc/150?img=10"
+  },
+  "$schema": "./node_modules/json-server/schema.json"
+}
